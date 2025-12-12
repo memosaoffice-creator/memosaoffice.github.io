@@ -148,6 +148,40 @@
   .footer-grid { flex-direction: column; align-items: flex-start; }
 }
 
+/* === MOBILE FIX FOR LATEST POSTS OVERFLOW === */
+@media (max-width: 768px) {
+
+  .cards {
+    display: flex;
+    flex-direction: column;   /* Stack cards vertically */
+    gap: 15px;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .card {
+    width: 100% !important;   /* Prevent horizontal scroll */
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+  }
+
+  .latest-posts {
+    padding: 0 15px;
+  }
+
+  body, html {
+    overflow-x: hidden !important;
+  }
+}
 
 #searchInput {
     color: #000;             /* Text color black */
